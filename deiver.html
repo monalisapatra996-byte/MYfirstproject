@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drivers - CareBridge Super Admin</title>
+
+    <link rel="stylesheet" href="driver.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <!-- LOGO -->
+        <div class="brand">
+            <div class="brand-logo">
+                <span class="material-symbols-outlined">medical_services</span>
+            </div>
+
+            <div class="brand-text">
+                <h2>CareBridge</h2>
+                <p>Super Admin Portal</p>
+            </div>
+        </div>
+
+        <nav>
+
+            <!-- OPERATIONS -->
+            <div class="nav-section">
+                <p class="section-title">OPERATIONS</p>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">dashboard</span>
+                    Dashboard
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">map</span>
+                    Live Operations
+                    <span class="nav-count">18</span>
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">event_note</span>
+                    Service Bookings
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">calendar_month</span>
+                    Appointments
+                </a>
+            </div>
+
+
+            <!-- CARE NETWORK -->
+            <div class="nav-section">
+                <p class="section-title">CARE NETWORK</p>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">personal_injury</span>
+                    Patients
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">local_hospital</span>
+                    Hospitals
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">stethoscope</span>
+                    Doctors
+                </a>
+            </div>
+
+
+           
+          
+      <!-- FLEET & FIELD -->
+<div class="nav-section">
+    <p class="section-title">FLEET & FIELD</p>
+
+    <a href="driver.html" class="nav-item active">
+        <span class="material-symbols-outlined">directions_car</span>
+        Drivers
+    </a>
+
+    <a href="../carecoordinators/carecordinators.html" class="nav-item">
+        <span class="material-symbols-outlined">support_agent</span>
+        Care Coordinators
+    </a>
+
+    <a href="../vehicles/vehicles.html" class="nav-item">
+        <span class="material-symbols-outlined">commute</span>
+        Vehicles
+    </a>
+</div>
+
+            <!-- BILLING & PACKAGES -->
+            <div class="nav-section">
+                <p class="section-title">BILLING & PACKAGES</p>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">inventory_2</span>
+                    Service Packages
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">sell</span>
+                    Pricing Management
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">payments</span>
+                    Payments & Transactions
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">receipt_long</span>
+                    Invoices
+                </a>
+            </div>
+
+
+            <!-- GOVERNANCE -->
+            <div class="nav-section">
+                <p class="section-title">GOVERNANCE</p>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">forum</span>
+                    Complaints & Support
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">notifications</span>
+                    Notifications
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">analytics</span>
+                    Reports & Analytics
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">admin_panel_settings</span>
+                    Staff & Roles
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">settings</span>
+                    Settings
+                </a>
+            </div>
+
+        </nav>
+    </aside>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="main-content">
+
+        <!-- HEADER -->
+        <header class="top-header">
+
+            <div class="header-left">
+                <h1>Drivers</h1>
+
+                <span class="location-badge">
+                    <span class="green-dot"></span>
+                    Hyderabad & Bengaluru Ops
+                </span>
+            </div>
+
+            <div class="header-right">
+
+                <div class="search-box">
+                    <span class="material-symbols-outlined">search</span>
+                    <input type="text" placeholder="Search booking ID, patient, driver...">
+                </div>
+
+                <button class="notification">
+                    <span class="material-symbols-outlined">notifications</span>
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="user-profile">
+                    <div class="avatar">AK</div>
+
+                    <div class="user-info">
+                        <h4>Arjun Kulkarni</h4>
+                        <p>Operations Head</p>
+                    </div>
+                </div>
+
+            </div>
+        </header>
+
+
+        <!-- PAGE BODY -->
+        <section class="content">
+
+            <!-- DESCRIPTION -->
+            <div class="page-description">
+
+                <p>
+                    Patient-trained concierge drivers, live shift availability,
+                    and background compliance
+                </p>
+
+                <button class="add-button">
+                    <span class="material-symbols-outlined">person_add</span>
+                    Add Driver
+                </button>
+
+            </div>
+
+
+            <!-- SUMMARY CARDS -->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <p>Total Fleet Drivers</p>
+                    <h2>64</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Active On Trip</p>
+                    <h2>18</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Available Standby</p>
+                    <h2>28</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>On-Time Pickup Rate</p>
+                    <h2>97.4%</h2>
+                </div>
+
+            </section>
+
+
+            <!-- DRIVER ROSTER AND PROFILE -->
+            <section class="driver-layout">
+
+
+                <!-- DRIVER ROSTER -->
+                <div class="roster-card">
+
+                    <div class="card-heading">
+                        <h2>Driver Roster</h2>
+
+                        <span>First Aid & Background Certified</span>
+                    </div>
+
+
+                    <div class="table-wrapper">
+
+                        <table>
+
+                            <thead>
+                                <tr>
+                                    <th>Driver</th>
+                                    <th>Vehicle</th>
+                                    <th>Current Trip</th>
+                                    <th>Rating</th>
+                                    <th>Duty Status</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <!-- DRIVER 1 -->
+                                <tr>
+                                    <td>
+                                        <div class="driver-cell">
+
+                                            <div class="driver-avatar photo-one">RK</div>
+
+                                            <div>
+                                                <strong>Ramesh Kumar</strong>
+                                                <small>DRV-184 · +91 98480 22104</small>
+                                            </div>
+
+                                        </div>
+                                    </td>
+
+                                    <td>
+                                        <strong>Toyota Innova Crysta</strong>
+                                        <small>TS 09 UB 4821</small>
+                                    </td>
+
+                                    <td>
+                                        <strong>CB-2026-6841</strong>
+                                    </td>
+
+                                    <td>
+                                        <strong>4.94 ★</strong>
+                                    </td>
+
+                                    <td>
+                                        <span class="status on-trip">On Trip</span>
+                                    </td>
+                                </tr>
+
+
+                                <!-- DRIVER 2 -->
+                                <tr>
+                                    <td>
+                                        <div class="driver-cell">
+
+                                            <div class="driver-avatar photo-two">MS</div>
+
+                                            <div>
+                                                <strong>Mahesh Shetty</strong>
+                                                <small>DRV-112 · +91 99001 45218</small>
+                                            </div>
+
+                                        </div>
+                                    </td>
+
+                                    <td>
+                                        <strong>Maruti Ertiga</strong>
+                                        <small>KA 03 MN 7729</small>
+                                    </td>
+
+                                    <td>
+                                        <strong>-</strong>
+                                    </td>
+
+                                    <td>
+                                        <strong>4.88 ★</strong>
+                                    </td>
+
+                                    <td>
+                                        <span class="status available">Available</span>
+                                    </td>
+                                </tr>
+
+
+                                <!-- DRIVER 3 -->
+                                <tr>
+                                    <td>
+                                        <div class="driver-cell">
+
+                                            <div class="driver-avatar photo-three">SP</div>
+
+                                            <div>
+                                                <strong>Srinivas Prasad</strong>
+                                                <small>DRV-139 · +91 90662 11064</small>
+                                            </div>
+
+                                        </div>
+                                    </td>
+
+                                    <td>
+                                        <strong>Force Traveller (Wheelchair)</strong>
+                                        <small>TS 08 EA 3310</small>
+                                    </td>
+
+                                    <td>
+                                        <strong>CB-2026-6845</strong>
+                                    </td>
+
+                                    <td>
+                                        <strong>4.91 ★</strong>
+                                    </td>
+
+                                    <td>
+                                        <span class="status on-trip">On Trip</span>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+                </div>
+
+
+                <!-- DRIVER PROFILE -->
+                <aside class="profile-card">
+
+                    <div class="profile-heading">
+
+                        <div class="profile-avatar">RK</div>
+
+                        <div>
+                            <h3>Ramesh Kumar</h3>
+                            <p>Permanent Driver · 4.8 Years of Service</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="profile-details">
+
+                        <div class="detail-row">
+                            <span>Driving License</span>
+                            <strong class="verified">Verified</strong>
+                        </div>
+
+                        <div class="detail-row">
+                            <span>Police Verification</span>
+                            <strong class="verified">Verified</strong>
+                        </div>
+
+                        <div class="detail-row">
+                            <span>First Aid & CPR</span>
+                            <strong class="verified">Certified</strong>
+                        </div>
+
+                        <div class="detail-row">
+                            <span>Monthly Fitness</span>
+                            <strong class="verified">Current</strong>
+                        </div>
+
+                    </div>
+
+
+                    <button class="manage-button">
+                        Manage File
+                    </button>
+
+                </aside>
+
+            </section>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>

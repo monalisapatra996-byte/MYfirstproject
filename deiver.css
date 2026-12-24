@@ -1,0 +1,696 @@
+/* =====================================
+   GLOBAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #F5F8FA;
+    color: #172B3A;
+    font-size: 13px;
+}
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* =====================================
+   SIDEBAR
+===================================== */
+
+.sidebar {
+    width: 205px;
+    min-width: 205px;
+    background: #FFFFFF;
+    border-right: 1px solid #D9E5E7;
+    padding: 16px 10px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 3px 5px;
+    margin-bottom: 23px;
+}
+
+.brand-logo {
+    width: 35px;
+    height: 35px;
+    background: #087F8C;
+    color: #FFFFFF;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.brand-logo span {
+    font-size: 22px;
+}
+
+.brand-text h2 {
+    font-size: 13px;
+    font-weight: 700;
+    color: #172B3A;
+}
+
+.brand-text p {
+    font-size: 9px;
+    color: #71818B;
+    margin-top: 3px;
+}
+
+
+/* =====================================
+   SIDEBAR NAVIGATION
+===================================== */
+
+.nav-section {
+    margin-bottom: 12px;
+}
+
+.section-title {
+    font-size: 9px;
+    font-weight: 700;
+    color: #687D8B;
+    padding: 0 7px;
+    margin-bottom: 5px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 27px;
+    padding: 5px 7px;
+    margin-bottom: 1px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #536674;
+    font-size: 10.5px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.nav-item .material-symbols-outlined {
+    font-size: 16px;
+    width: 16px;
+}
+
+.nav-item:hover {
+    background: #F1F6F7;
+}
+
+.nav-item.active {
+    background: #CFF0F1;
+    color: #006D78;
+    font-weight: 700;
+}
+
+.nav-item.active .material-symbols-outlined {
+    color: #087F8C;
+}
+
+.nav-count {
+    margin-left: auto;
+    background: #BDFFDD;
+    color: #176B50;
+    border-radius: 10px;
+    padding: 2px 5px;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   MAIN CONTENT
+===================================== */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* =====================================
+   TOP HEADER
+===================================== */
+
+.top-header {
+    height: 62px;
+    background: #FFFFFF;
+    border-bottom: 1px solid #D9E5E7;
+    padding: 0 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-left h1 {
+    font-size: 17px;
+    font-weight: 650;
+    color: #172B3A;
+}
+
+.location-badge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #E8F3F5;
+    color: #526A77;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 600;
+}
+
+.green-dot {
+    width: 6px;
+    height: 6px;
+    background: #1A8662;
+    border-radius: 50%;
+}
+
+
+/* =====================================
+   HEADER RIGHT
+===================================== */
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    width: 220px;
+}
+
+.search-box span {
+    font-size: 17px;
+    color: #647887;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: 10px;
+    color: #172B3A;
+}
+
+.search-box input::placeholder {
+    color: #83929B;
+}
+
+.notification {
+    position: relative;
+    border: none;
+    background: transparent;
+    color: #536674;
+    cursor: pointer;
+}
+
+.notification span:first-child {
+    font-size: 19px;
+}
+
+.notification-dot {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: #C4505C;
+    border-radius: 50%;
+    top: 0;
+    right: 0;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-left: 12px;
+    border-left: 1px solid #D9E5E7;
+}
+
+.avatar {
+    width: 30px;
+    height: 30px;
+    background: #087F8C;
+    color: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.user-info h4 {
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.user-info p {
+    font-size: 8px;
+    color: #71818B;
+    margin-top: 3px;
+}
+
+
+/* =====================================
+   PAGE CONTENT
+===================================== */
+
+.content {
+    padding: 20px 22px;
+}
+
+.page-description {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+    gap: 12px;
+}
+
+.page-description p {
+    font-size: 11px;
+    color: #627582;
+}
+
+
+/* ADD DRIVER BUTTON */
+
+.add-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 9px 13px;
+    border: none;
+    border-radius: 5px;
+    background: #087F8C;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.add-button:hover {
+    background: #176B87;
+}
+
+.add-button span {
+    font-size: 15px;
+}
+
+
+/* =====================================
+   SUMMARY CARDS
+===================================== */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 17px;
+}
+
+.stat-card {
+    min-height: 75px;
+    padding: 12px 14px;
+    background: #FFFFFF;
+    border: 1px solid #D9E5E7;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(23, 43, 58, 0.04);
+}
+
+.stat-card p {
+    font-size: 10px;
+    color: #586E7B;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.stat-card h2 {
+    font-size: 21px;
+    font-weight: 650;
+    color: #172B3A;
+    letter-spacing: -0.4px;
+}
+
+
+/* =====================================
+   DRIVER LAYOUT
+===================================== */
+
+.driver-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2.8fr) minmax(230px, 1.2fr);
+    gap: 14px;
+    align-items: start;
+}
+
+
+/* =====================================
+   DRIVER ROSTER CARD
+===================================== */
+
+.roster-card {
+    background: #FFFFFF;
+    border: 1px solid #D9E5E7;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(23, 43, 58, 0.04);
+}
+
+.card-heading {
+    min-height: 44px;
+    padding: 12px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    border-bottom: 1px solid #D9E5E7;
+}
+
+.card-heading h2 {
+    font-size: 13px;
+    font-weight: 700;
+    color: #263B49;
+}
+
+.card-heading span {
+    font-size: 9px;
+    color: #647987;
+}
+
+
+/* =====================================
+   TABLE
+===================================== */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    white-space: nowrap;
+}
+
+thead {
+    background: #F5F8FA;
+}
+
+th {
+    height: 34px;
+    padding: 8px 10px;
+    font-size: 9px;
+    font-weight: 700;
+    color: #536A79;
+    border-bottom: 1px solid #D9E5E7;
+}
+
+td {
+    height: 59px;
+    padding: 8px 10px;
+    border-bottom: 1px solid #E4EBED;
+    font-size: 10px;
+    color: #354B59;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background: #F7FAFB;
+}
+
+td strong {
+    display: block;
+    font-size: 10px;
+    font-weight: 650;
+    color: #263B49;
+}
+
+td small {
+    display: block;
+    font-size: 9px;
+    color: #71818B;
+    margin-top: 3px;
+}
+
+
+/* =====================================
+   DRIVER CELL
+===================================== */
+
+.driver-cell {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.driver-avatar {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 9px;
+    font-weight: 700;
+    border: 1px solid #D9E5E7;
+}
+
+.photo-one {
+    background: #D6E7E6;
+    color: #176B67;
+}
+
+.photo-two {
+    background: #174B55;
+    color: #FFFFFF;
+}
+
+.photo-three {
+    background: #CFF0ED;
+    color: #087F8C;
+}
+
+
+/* =====================================
+   DRIVER STATUS
+===================================== */
+
+.status {
+    display: inline-block;
+    padding: 4px 9px;
+    border-radius: 12px;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.on-trip {
+    background: #D5F0F2;
+    color: #087783;
+}
+
+.available {
+    background: #CFF8E1;
+    color: #167A54;
+}
+
+
+/* =====================================
+   DRIVER PROFILE
+===================================== */
+
+.profile-card {
+    background: #FFFFFF;
+    border: 1px solid #D9E5E7;
+    border-radius: 8px;
+    padding: 14px;
+    box-shadow: 0 1px 3px rgba(23, 43, 58, 0.04);
+}
+
+.profile-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid #EDF0F1;
+}
+
+.profile-avatar {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    border-radius: 50%;
+    background: #D6E7E6;
+    color: #176B67;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.profile-heading h3 {
+    font-size: 11px;
+    font-weight: 700;
+    color: #263B49;
+}
+
+.profile-heading p {
+    font-size: 8px;
+    color: #71818B;
+    margin-top: 4px;
+}
+
+
+/* PROFILE DETAILS */
+
+.profile-details {
+    padding: 9px 0;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    min-height: 24px;
+}
+
+.detail-row span {
+    font-size: 9px;
+    color: #627582;
+}
+
+.detail-row strong {
+    font-size: 9px;
+    font-weight: 650;
+}
+
+.verified {
+    color: #21835C;
+}
+
+
+/* MANAGE BUTTON */
+
+.manage-button {
+    width: 100%;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    background: #087F8C;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.manage-button:hover {
+    background: #176B87;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1100px) {
+
+    .sidebar {
+        width: 190px;
+        min-width: 190px;
+    }
+
+    .driver-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 750px) {
+
+    .dashboard {
+        display: block;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 100%;
+    }
+
+    .sidebar nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px;
+    }
+
+    .top-header {
+        height: auto;
+        padding: 15px;
+        flex-wrap: wrap;
+    }
+
+    .header-right {
+        flex-wrap: wrap;
+    }
+
+    .content {
+        padding: 15px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .page-description {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .driver-layout {
+        grid-template-columns: 1fr;
+    }
+
+}
