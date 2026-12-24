@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vehicles - CareBridge Super Admin</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="vehicles.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <div class="logo-icon">
+                <span class="material-symbols-outlined">medical_services</span>
+            </div>
+
+            <div>
+                <h2>CareBridge</h2>
+                <p>Super Admin Portal</p>
+            </div>
+        </div>
+
+        <!-- OPERATIONS -->
+        <p class="section-title">Operations</p>
+
+        <a href="#" class="nav-link">
+            <span class="material-symbols-outlined">dashboard</span>
+            Dashboard
+        </a>
+
+        <a href="#" class="nav-link">
+            <span class="material-symbols-outlined">map</span>
+            Live Operations
+            <span class="count">18</span>
+        </a>
+
+        <a href="#" class="nav-link">
+            <span class="material-symbols-outlined">event_note</span>
+            Service Bookings
+        </a>
+
+        <a href="#" class="nav-link">
+            <span class="material-symbols-outlined">calendar_month</span>
+            Appointments
+        </a>
+
+        <!-- CARE NETWORK -->
+        <p class="section-title">Care Network</p>
+
+        <a href="#" class="nav-link">
+            <span class="material-symbols-outlined">personal_injury</span>
+            Patients
+        </a>
+
+        <a href="#" class="nav-link">
+            <span class="material-symbols-outlined">local_hospital</span>
+            Hospitals
+        </a>
+
+        <a href="#" class="nav-link">
+            <span class="material-symbols-outlined">stethoscope</span>
+            Doctors
+        </a>
+
+        <!-- FLEET & FIELD -->
+        <p class="section-title">Fleet & Field</p>
+
+        <a href="../driver/driver.html" class="nav-link">
+            <span class="material-symbols-outlined">directions_car</span>
+            Drivers
+        </a>
+
+        <a href="../carecordinators/carecordinators.html" class="nav-link">
+            <span class="material-symbols-outlined">support_agent</span>
+            Care Coordinators
+        </a>
+
+        <a href="vehicles.html" class="nav-link active">
+            <span class="material-symbols-outlined">commute</span>
+            Vehicles
+        </a>
+
+        <!-- BILLING & PACKAGES -->
+        <p class="section-title">Billing & Packages</p>
+
+        <a href="#" class="nav-link">
+            <span class="material-symbols-outlined">inventory_2</span>
+            Service Packages
+        </a>
+
+        <a href="#" class="nav-link">
+            <span class="material-symbols-outlined">sell</span>
+            Pricing Management
+        </a>
+
+        <a href="#" class="nav-link">
+            <span class="material-symbols-outlined">payments</span>
+            Payments & Transactions
+        </a>
+
+        <a href="#" class="nav-link">
+            <span class="material-symbols-outlined">receipt_long</span>
+            Invoices
+        </a>
+
+        <!-- GOVERNANCE -->
+        <p class="section-title">Governance</p>
+
+        <a href="#" class="nav-link">
+            <span class="material-symbols-outlined">forum</span>
+            Complaints & Support
+        </a>
+
+        <a href="#" class="nav-link">
+            <span class="material-symbols-outlined">notifications</span>
+            Notifications
+        </a>
+
+        <a href="#" class="nav-link">
+            <span class="material-symbols-outlined">analytics</span>
+            Reports & Analytics
+        </a>
+
+        <a href="#" class="nav-link">
+            <span class="material-symbols-outlined">admin_panel_settings</span>
+            Staff & Roles
+        </a>
+
+        <a href="#" class="nav-link">
+            <span class="material-symbols-outlined">settings</span>
+            Settings
+        </a>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <div class="main">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <div class="header-left">
+                <h1>Vehicles</h1>
+
+                <span class="location">
+                    <span class="green-dot"></span>
+                    Hyderabad & Bengaluru Ops
+                </span>
+            </div>
+
+            <div class="header-right">
+
+                <!-- SEARCH -->
+                <div class="search-box">
+                    <span class="material-symbols-outlined">search</span>
+
+                    <input
+                        type="text"
+                        placeholder="Search booking ID, patient, driver..."
+                    >
+                </div>
+
+                <!-- NOTIFICATION -->
+                <div class="notification">
+                    <span class="material-symbols-outlined">notifications</span>
+                    <span class="notification-dot"></span>
+                </div>
+
+                <!-- PROFILE -->
+                <div class="profile">
+
+                    <div class="profile-circle">AK</div>
+
+                    <div>
+                        <h4>Arjun Kulkarni</h4>
+                        <p>Operations Head</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <main class="content">
+
+            <!-- DESCRIPTION AND ADD BUTTON -->
+            <div class="description-row">
+
+                <p>
+                    Sanitized medical transport fleet, wheelchair-accessible vans,
+                    and fitness compliance
+                </p>
+
+                <button class="add-button" type="button">
+                    <span class="material-symbols-outlined">add</span>
+                    Add Vehicle
+                </button>
+
+            </div>
+
+
+            <!-- STATISTICS -->
+            <section class="cards">
+
+                <div class="card">
+                    <p>Total Fleet</p>
+                    <h2>58</h2>
+                </div>
+
+                <div class="card">
+                    <p>Wheelchair Vans</p>
+                    <h2>16</h2>
+                </div>
+
+                <div class="card">
+                    <p>Active Today</p>
+                    <h2>46</h2>
+                </div>
+
+                <div class="card">
+                    <p>Service Due</p>
+                    <h2>3</h2>
+                </div>
+
+            </section>
+
+
+            <!-- FLEET INVENTORY -->
+            <section class="table-container">
+
+                <div class="table-header">
+
+                    <h2>Fleet Inventory</h2>
+
+                    <p>GPS Telemetry Active</p>
+
+                </div>
+
+
+                <div class="table-scroll">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Reg. Number</th>
+                                <th>Model & Type</th>
+                                <th>Onboard Equipment</th>
+                                <th>Assigned Driver</th>
+                                <th>Insurance / PUC</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+
+                        <tbody>
+
+                            <!-- VEHICLE 1 -->
+                            <tr>
+
+                                <td class="registration">
+                                    TS 09 UB 4821
+                                </td>
+
+                                <td>
+                                    <strong>Toyota Innova Crysta</strong>
+                                    <small>Comfort MPV · Hyderabad</small>
+                                </td>
+
+                                <td>
+                                    Folding Wheelchair, First-Aid Kit, Oximeter
+                                </td>
+
+                                <td>
+                                    Ramesh Kumar
+                                </td>
+
+                                <td>
+                                    Valid till Nov 2027
+                                </td>
+
+                                <td>
+                                    <span class="status on-trip">
+                                        On Trip
+                                    </span>
+                                </td>
+
+                            </tr>
+
+
+                            <!-- VEHICLE 2 -->
+                            <tr>
+
+                                <td class="registration">
+                                    TS 08 EA 3310
+                                </td>
+
+                                <td>
+                                    <strong>Force Traveller Assisted</strong>
+                                    <small>Hydraulic Ramp · Hyderabad</small>
+                                </td>
+
+                                <td>
+                                    Hydraulic Lift, Oxygen Cylinder, Stretcher Lock
+                                </td>
+
+                                <td>
+                                    Srinivas Prasad
+                                </td>
+
+                                <td>
+                                    Valid till Aug 2027
+                                </td>
+
+                                <td>
+                                    <span class="status on-trip">
+                                        On Trip
+                                    </span>
+                                </td>
+
+                            </tr>
+
+
+                            <!-- VEHICLE 3 -->
+                            <tr>
+
+                                <td class="registration">
+                                    KA 03 MN 7729
+                                </td>
+
+                                <td>
+                                    <strong>Maruti Ertiga Smart</strong>
+                                    <small>Standard Sedan/MPV · Bengaluru</small>
+                                </td>
+
+                                <td>
+                                    First-Aid Kit, Sanitization Pack
+                                </td>
+
+                                <td>
+                                    Mahesh Shetty
+                                </td>
+
+                                <td>
+                                    Valid till Jan 2028
+                                </td>
+
+                                <td>
+                                    <span class="status standby">
+                                        Standby
+                                    </span>
+                                </td>
+
+                            </tr>
+
+
+                            <!-- VEHICLE 4 -->
+                            <tr>
+
+                                <td class="registration">
+                                    TS 07 GK 9120
+                                </td>
+
+                                <td>
+                                    <strong>Toyota Innova Hycross</strong>
+                                    <small>Premium Hybrid · Hyderabad</small>
+                                </td>
+
+                                <td>
+                                    Wheelchair, BP Monitor, Air Purifier
+                                </td>
+
+                                <td>
+                                    Unassigned
+                                </td>
+
+                                <td>
+                                    Service Due (600 km)
+                                </td>
+
+                                <td>
+                                    <span class="status maintenance">
+                                        Maintenance
+                                    </span>
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</div>
+
+</body>
+</html>
